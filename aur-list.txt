@@ -1,0 +1,17 @@
+bridge-utils
+dynamips
+gns3-gui-2
+gns3-server-2
+obsidian-bin
+paru-bin
+paru-bin-debug
+pokemon-colorscripts-git
+python-pyqt5-extra-modules
+python312
+rofi-bluetooth-git
+spicetify-cli
+spotify
+ubridge
+vpcs
+yay
+yay-debug
