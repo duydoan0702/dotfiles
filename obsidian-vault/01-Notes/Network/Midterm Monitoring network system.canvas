@@ -1,0 +1,26 @@
+{
+	"nodes":[
+		{"id":"c8890bbe4e843210","type":"group","x":100,"y":-120,"width":540,"height":320,"label":"ZABBIX COMPONENT"},
+		{"id":"383ac1282751f543","type":"text","text":"Zabbix Agent","x":140,"y":90,"width":140,"height":60},
+		{"id":"c37ec69bb2161e89","type":"text","text":"Zabbix Server","x":440,"y":90,"width":140,"height":60},
+		{"id":"3ebfde3cdd6a0b9f","type":"text","text":"DATABASE ( MySQL, PostgreSQL, MariaDB)","x":721,"y":30,"width":375,"height":60},
+		{"id":"5f80a3696268f3a9","type":"text","text":"OS - Ubuntu 24.04","x":-420,"y":-30,"width":250,"height":60},
+		{"id":"fb97ce718632b603","type":"text","text":"WEB SERVER ( Apache, Nginx, Tomcat)","x":149,"y":-420,"width":343,"height":60},
+		{"id":"98e370299e01a6c8","type":"text","text":"My Browser","x":236,"y":-680,"width":162,"height":60},
+		{"id":"ec57594851a0845f","type":"text","text":"Frontend","x":261,"y":-90,"width":120,"height":60}
+	],
+	"edges":[
+		{"id":"ade67d0cc31e3203","fromNode":"c37ec69bb2161e89","fromSide":"bottom","toNode":"3ebfde3cdd6a0b9f","toSide":"bottom","label":"SQL queries"},
+		{"id":"600c5ae3facfc4c5","fromNode":"ec57594851a0845f","fromSide":"right","toNode":"3ebfde3cdd6a0b9f","toSide":"top"},
+		{"id":"8ade3a9072e5eda3","fromNode":"5f80a3696268f3a9","fromSide":"right","toNode":"383ac1282751f543","toSide":"left","label":"Metrics -> TCP"},
+		{"id":"5fb829add83b4474","fromNode":"383ac1282751f543","fromSide":"right","toNode":"c37ec69bb2161e89","toSide":"left","label":"TCP"},
+		{"id":"1d037a1151e2d611","fromNode":"3ebfde3cdd6a0b9f","fromSide":"bottom","toNode":"c37ec69bb2161e89","toSide":"bottom"},
+		{"id":"a7ab9b7c2d152487","fromNode":"fb97ce718632b603","fromSide":"bottom","toNode":"ec57594851a0845f","toSide":"top"},
+		{"id":"1ac775b19befeca1","fromNode":"98e370299e01a6c8","fromSide":"bottom","toNode":"fb97ce718632b603","toSide":"top","label":"HTTP / HTTPS ( 80 / 443 )"},
+		{"id":"7d241a885172a641","fromNode":"3ebfde3cdd6a0b9f","fromSide":"top","toNode":"ec57594851a0845f","toSide":"right"}
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
+}

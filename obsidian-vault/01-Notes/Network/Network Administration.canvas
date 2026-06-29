@@ -1,0 +1,52 @@
+{
+	"nodes":[
+		{"id":"10aced9ebd3b9775","type":"group","x":-920,"y":-680,"width":1300,"height":1240,"label":"ON-Prem"},
+		{"id":"aea0ac149033cb3b","type":"group","x":-2080,"y":-1080,"width":810,"height":380,"label":"AWS - EC2"},
+		{"id":"3d638b1c91bbfebe","type":"text","text":"## **Data Layer: Primary/Replica + DR**","x":730,"y":470,"width":540,"height":80},
+		{"id":"2b5f3d64ab88a3a1","type":"text","text":"## ** App Layer: Webservers**","x":720,"y":210,"width":420,"height":80},
+		{"id":"6f42e30e956af356","type":"text","text":"## ** HA Layer: VRRP + LB**","x":720,"y":-120,"width":340,"height":60},
+		{"id":"64b0bcf4d5006250","type":"text","text":"## **Ingress: Tunnel connectors**","x":720,"y":-480,"width":420,"height":60},
+		{"id":"5868e0029c722fb2","type":"text","text":"## **Edge ( Cluodflare)**  ","x":720,"y":-970,"width":300,"height":60},
+		{"id":"0c355503eab538de","type":"text","text":"Replica Database ( My SQL)\n- read-only","x":-1562,"y":-890,"width":250,"height":110},
+		{"id":"3274835de23a3739","type":"text","text":"- DR Public endpoint (ALB)\n- DR Webserver","x":-2000,"y":-1015,"width":625,"height":90},
+		{"id":"bc0669ed9b8e4a60","type":"text","text":"DR DB Primary ( My SQL )\n- read / write","x":-2040,"y":-890,"width":250,"height":110},
+		{"id":"f348cbc767e0c7f4","type":"text","text":"VIP [ Vitrual IP (VRRP)]","x":-572,"y":-320,"width":250,"height":60},
+		{"id":"6486d3997e4ec25d","type":"text","text":"Clould flare tunnel","x":-574,"y":-620,"width":250,"height":60},
+		{"id":"8ff15b6f42bb794e","type":"text","text":"User Internet","x":42,"y":-1000,"width":250,"height":60},
+		{"id":"281254a37a151937","type":"text","text":"cloudflare connector 1","x":-780,"y":-480,"width":250,"height":60},
+		{"id":"a7458d31942b5011","type":"text","text":"clouldflare connector 2","x":-324,"y":-480,"width":250,"height":60},
+		{"id":"6794682b406eb5cf","type":"text","text":"websever1 ( NGNIX / Apache + website)","x":-880,"y":180,"width":340,"height":50},
+		{"id":"843dde8fd8f00ebe","type":"text","text":"LB2  [HAProxy / NGINX + Keepalive]\n\t\t        Standby","x":-74,"y":-120,"width":312,"height":60},
+		{"id":"d316da02dd70b157","type":"text","text":"## **Clould flare ( DNS / Proxy/ WAF)**","x":-655,"y":-1000,"width":500,"height":75},
+		{"id":"a7fd57a5cb09883e","type":"text","text":"LB1  [HAProxy / NGINX + Keepalive ]\n\t\tActive","x":-607,"y":-120,"width":320,"height":60},
+		{"id":"6de04b6c5bcff684","type":"text","text":"Primary Database ","x":-835,"y":450,"width":250,"height":60},
+		{"id":"da6f0213612a8143","type":"text","text":"webserver2 ( NGNIX / Apache + website)","x":-297,"y":180,"width":366,"height":50},
+		{"id":"e53a81a28fa15d37","type":"text","text":"Replica Database ","x":-239,"y":450,"width":250,"height":60}
+	],
+	"edges":[
+		{"id":"cb391730fd79948f","fromNode":"8ff15b6f42bb794e","fromSide":"left","toNode":"d316da02dd70b157","toSide":"right"},
+		{"id":"6af289ecf30b35a1","fromNode":"f348cbc767e0c7f4","fromSide":"bottom","toNode":"a7fd57a5cb09883e","toSide":"top"},
+		{"id":"6ac4080e2f748251","fromNode":"a7fd57a5cb09883e","fromSide":"right","toNode":"843dde8fd8f00ebe","toSide":"left"},
+		{"id":"d546a2dc5ebca8ef","fromNode":"843dde8fd8f00ebe","fromSide":"left","toNode":"a7fd57a5cb09883e","toSide":"right","fromEnd":"arrow","label":"VRRP"},
+		{"id":"1b967345ba074ed2","fromNode":"d316da02dd70b157","fromSide":"bottom","toNode":"6486d3997e4ec25d","toSide":"top"},
+		{"id":"fb85d65d5e14e04e","fromNode":"6486d3997e4ec25d","fromSide":"bottom","toNode":"281254a37a151937","toSide":"top"},
+		{"id":"d500e635d0a18f33","fromNode":"281254a37a151937","fromSide":"bottom","toNode":"f348cbc767e0c7f4","toSide":"top"},
+		{"id":"5c6c625ddc9456e5","fromNode":"d316da02dd70b157","fromSide":"left","toNode":"aea0ac149033cb3b","toSide":"right","label":"failover"},
+		{"id":"c9dec223a6845ccb","fromNode":"6de04b6c5bcff684","fromSide":"left","toNode":"0c355503eab538de","toSide":"bottom","label":"Async + lag + promote"},
+		{"id":"3674bddcf18e4590","fromNode":"0c355503eab538de","fromSide":"left","toNode":"bc0669ed9b8e4a60","toSide":"right","label":"Promote"},
+		{"id":"7417891ba4a46566","fromNode":"6de04b6c5bcff684","fromSide":"right","toNode":"e53a81a28fa15d37","toSide":"left"},
+		{"id":"b900dbad0244773d","fromNode":"6486d3997e4ec25d","fromSide":"bottom","toNode":"a7458d31942b5011","toSide":"top"},
+		{"id":"098c5987c2a37c13","fromNode":"a7458d31942b5011","fromSide":"bottom","toNode":"f348cbc767e0c7f4","toSide":"top"},
+		{"id":"4e47b9126c8c78b4","fromNode":"a7fd57a5cb09883e","fromSide":"bottom","toNode":"6794682b406eb5cf","toSide":"top"},
+		{"id":"1e01392d4c11287b","fromNode":"6794682b406eb5cf","fromSide":"bottom","toNode":"6de04b6c5bcff684","toSide":"top","label":"write queries"},
+		{"id":"02c1ce2a02f489e7","fromNode":"da6f0213612a8143","fromSide":"bottom","toNode":"e53a81a28fa15d37","toSide":"top","label":"read queries"},
+		{"id":"009249655c7a5db4","fromNode":"e53a81a28fa15d37","fromSide":"left","toNode":"6de04b6c5bcff684","toSide":"right"},
+		{"id":"65c483cd1948519c","fromNode":"6794682b406eb5cf","fromSide":"right","toNode":"e53a81a28fa15d37","toSide":"top"},
+		{"id":"8a7593a6ad1e7e99","fromNode":"a7fd57a5cb09883e","fromSide":"bottom","toNode":"da6f0213612a8143","toSide":"top"},
+		{"id":"f6b02b0d7019c839","fromNode":"da6f0213612a8143","fromSide":"left","toNode":"6de04b6c5bcff684","toSide":"top"}
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
+}

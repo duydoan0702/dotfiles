@@ -1,0 +1,29 @@
+{
+	"nodes":[
+		{"id":"13bebe3d894eecc3","type":"text","text":"## **Chương 1: Những Vấn Đề Cơ Bản Về Nhà Nước Và Pháp Luật.**","x":-600,"y":-140,"width":540,"height":90},
+		{"id":"d25b5223215670c9","type":"text","text":"### 1.1 Những vấn đề cơ bản về nhà nước","x":154,"y":-383,"width":406,"height":83},
+		{"id":"0d685b725de86c6a","type":"text","text":"#### a, Nguồn gốc nhà nước","x":786,"y":-643,"width":250,"height":60},
+		{"id":"ae414676f9d4ab30","type":"text","text":"- **Thuyết thần học:** Nhà nước do thượng đế sáng tạo ra","x":1152,"y":-760,"width":388,"height":69},
+		{"id":"c8443e9db2577e6a","type":"text","text":"#### b, Bản chất nhà nước","x":786,"y":-145,"width":250,"height":60},
+		{"id":"665174308e0ed7df","type":"text","text":"- ","x":1548,"y":-314,"width":250,"height":60},
+		{"id":"35e232c1ff44d589","type":"text","text":"**Tính giai cấp**","x":1121,"y":-254,"width":250,"height":60},
+		{"id":"f8893b52bd225ae7","type":"text","text":"**Tính xã hội**","x":1121,"y":-40,"width":250,"height":60},
+		{"id":"a805a93a9f04a94d","type":"text","text":"**Thuyết khế ước:** NN ra đời là kết quả của một khế ước được ký kết giữa những con người sống trong trạng thái tự nhiên không có NN.","x":1121,"y":-583,"width":388,"height":109}
+	],
+	"edges":[
+		{"id":"f86b2daa549f6ae6","fromNode":"13bebe3d894eecc3","fromSide":"right","toNode":"d25b5223215670c9","toSide":"left"},
+		{"id":"fcaaa430b15d1ffd","fromNode":"d25b5223215670c9","fromSide":"right","toNode":"0d685b725de86c6a","toSide":"left"},
+		{"id":"f7aca8f34fd32dfd","fromNode":"0d685b725de86c6a","fromSide":"right","toNode":"ae414676f9d4ab30","toSide":"left"},
+		{"id":"fe7edf7284a6d632","fromNode":"0d685b725de86c6a","fromSide":"right","toNode":"a805a93a9f04a94d","toSide":"left"},
+		{"id":"ebfe40640ea65513","fromNode":"d25b5223215670c9","fromSide":"right","toNode":"c8443e9db2577e6a","toSide":"left"},
+		{"id":"0e315e91c6844f5c","fromNode":"c8443e9db2577e6a","fromSide":"right","toNode":"35e232c1ff44d589","toSide":"left"},
+		{"id":"83e469e349b5ae38","fromNode":"c8443e9db2577e6a","fromSide":"right","toNode":"f8893b52bd225ae7","toSide":"left"},
+		{"id":"5b34d5fe6af11b38","fromNode":"35e232c1ff44d589","fromSide":"bottom","toNode":"f8893b52bd225ae7","toSide":"top"},
+		{"id":"7cef961ad7bbe259","fromNode":"f8893b52bd225ae7","fromSide":"top","toNode":"35e232c1ff44d589","toSide":"bottom","label":"Mẫu thuẫn ( kt, ctrị, ttưởng )"},
+		{"id":"1789a1bb083426f0","fromNode":"35e232c1ff44d589","fromSide":"right","toNode":"665174308e0ed7df","toSide":"left"}
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
+}
