@@ -1,0 +1,86 @@
+"$schema" = "https://starship.rs/config-schema.json"
+
+# 2 dòng nhưng không bị rời rạc
+add_newline = true
+
+# Dòng 1: khối powerline (đậm -> nhạt)
+# Dòng 2: chỉ ký tự nhập lệnh + nét nối
+format = """
+[](fg:teal1)\
+$os\
+$username\
+$hostname\
+[](fg:teal1 bg:teal2)\
+$directory\
+[](fg:teal2 bg:teal3)\
+$git_branch\
+$git_status\
+[](fg:teal3)\
+$line_break\
+[╰─ 🇻🇳 ](fg:teal3)$character
+"""
+
+# Bỏ right prompt để gọn giống ảnh (đỡ “lòi” ra bên phải)
+right_format = ""
+
+# ===== Palette: Teal (đậm -> nhạt) =====
+palette = "teal_fade"
+
+[palettes.teal_fade]
+# teal đậm nhất ở đầu (logo)
+teal1 = "#2DD4BF"
+# nhạt dần
+teal2 = "#5EEAD4"
+teal3 = "#99F6E4"
+
+# nền/chữ
+base  = "#0B1220"  # chữ trên nền teal
+text  = "#E6E6E6"  # chữ trên nền terminal
+
+# ===== OS (logo) =====
+[os]
+disabled = false
+style = "bg:teal1 fg:base"
+format = "[ 󰣇 ]($style)"  # logo Arch nổi bật (nerd font)
+
+# Nếu bạn muốn OS tự đổi icon theo hệ điều hành, dùng cái này thay cho format ở trên:
+# format = "[ $symbol ]($style)"
+
+[os.symbols]
+Arch = "󰣇"
+
+# ===== USER / HOST: duy@archlinux =====
+[username]
+show_always = true
+style_user = "bold bg:teal1 fg:base"
+style_root = "bold bg:teal1 fg:base"
+format = "[ $user]($style)"
+
+[hostname]
+ssh_only = false
+style = "bg:teal1 fg:base"
+format = "[@$hostname ]($style)"
+
+# ===== DIRECTORY =====
+[directory]
+style = "bg:teal2 fg:base"
+format = "[ $path ]($style)"
+truncation_length = 4
+truncation_symbol = "…/"
+truncate_to_repo = false
+
+# ===== GIT =====
+[git_branch]
+symbol = ""
+style = "bg:teal3 fg:base"
+format = "[ $symbol $branch ]($style)"
+
+[git_status]
+style = "bg:teal3 fg:base"
+format = "[ $all_status$ahead_behind ]($style)"
+
+# ===== Prompt char (dòng 2) =====
+[character]
+success_symbol = "[❯](fg:teal1)"
+error_symbol = "[❯](fg:#FB7185)"
+vimcmd_symbol = "[❮](fg:teal1)"

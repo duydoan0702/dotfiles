@@ -1,0 +1,21 @@
+2026/05/16-00:37:23.987 74de Reusing MANIFEST /home/duy/.config/obsidian/Partitions/vault-ee97c182bd5c6624/Local Storage/leveldb/MANIFEST-000001
+2026/05/16-00:37:23.987 74de Recovering log #17
+2026/05/16-00:37:23.988 74de Reusing old log /home/duy/.config/obsidian/Partitions/vault-ee97c182bd5c6624/Local Storage/leveldb/000017.log 
+2026/05/16-00:38:24.024 745e Level-0 table #20: started
+2026/05/16-00:38:24.035 745e Level-0 table #20: 282177 bytes OK
+2026/05/16-00:38:24.036 745e Delete type=0 #17
+2026/05/16-00:38:24.036 745e Compacting 4@0 + 1@1 files
+2026/05/16-00:38:24.045 745e Generated table #21@0: 6 keys, 280596 bytes
+2026/05/16-00:38:24.045 745e Compacted 4@0 + 1@1 files => 280596 bytes
+2026/05/16-00:38:24.046 745e compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/05/16-00:38:24.046 745e Delete type=2 #14
+2026/05/16-00:38:24.046 745e Delete type=2 #20
+2026/05/16-00:38:24.046 745e Delete type=2 #11
+2026/05/16-00:38:24.046 745e Delete type=2 #8
+2026/05/16-00:38:24.046 745e Delete type=2 #16
+2026/05/16-01:15:08.111 745e Level-0 table #23: started
+2026/05/16-01:15:08.125 745e Level-0 table #23: 519266 bytes OK
+2026/05/16-01:15:08.126 745e Delete type=0 #19
+2026/05/16-01:40:07.112 74dd Level-0 table #25: started
+2026/05/16-01:40:07.131 74dd Level-0 table #25: 619184 bytes OK
+2026/05/16-01:40:07.132 74dd Delete type=0 #22

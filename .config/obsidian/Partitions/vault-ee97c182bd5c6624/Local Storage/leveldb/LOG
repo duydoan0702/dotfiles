@@ -1,0 +1,6 @@
+2026/05/20-17:15:55.575 2574 Reusing MANIFEST /home/duy/.config/obsidian/Partitions/vault-ee97c182bd5c6624/Local Storage/leveldb/MANIFEST-000001
+2026/05/20-17:15:55.575 2574 Recovering log #24
+2026/05/20-17:15:55.576 2574 Reusing old log /home/duy/.config/obsidian/Partitions/vault-ee97c182bd5c6624/Local Storage/leveldb/000024.log 
+2026/05/20-17:16:55.603 2574 Level-0 table #28: started
+2026/05/20-17:16:55.617 2574 Level-0 table #28: 615674 bytes OK
+2026/05/20-17:16:55.618 2574 Delete type=0 #24

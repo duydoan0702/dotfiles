@@ -1,0 +1,101 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 34,
+  "spacing": 10,
+  "margin-top": 6,
+  "margin-left": 10,
+  "margin-right": 10,
+
+  "modules-left": [
+    "custom/arch",
+    "custom/clock",
+    "temperature",
+    "mpris"
+  ],
+  "modules-center": [
+    "niri/workspaces"
+  ],
+  "modules-right": [
+    "pulseaudio",
+    "network",
+    "battery",
+    "tray"
+  ],
+
+  "custom/arch": {
+    "format": "",
+    "tooltip": false
+  },
+
+  "custom/clock": {
+    "exec": "date '+%I:%M %p'",
+    "interval": 1,
+    "format": "󰥔 {}",
+    "tooltip": true
+  },
+
+  "temperature": {
+    "format": "  {temperatureC}°C",
+    "tooltip": false
+  },
+
+  "mpris": {
+    "format": "{player_icon} {title}",
+    "format-paused": " {title}",
+    "max-length": 35,
+    "player-icons": {
+      "default": "",
+      "spotify": "",
+      "firefox": "",
+      "mpv": "󰐹"
+    }
+  },
+
+  "niri/workspaces": {
+    // "disable-scroll": false,
+    // "tooltip": false,
+    // "format": "{index}"
+     "format": "{icon}",
+     "format-icons": {
+    "1": "🌞",
+    "2": "☀️",
+    "3": "🌤️",
+    "4": "🌦️",
+    "5": "☁️",
+    "6": "🌧️",
+    "7": "⛈️",
+    "8": "🌩️",
+    "default": "🌨️"
+   }
+  },
+
+  "pulseaudio": {
+    "format": "  {volume}%",
+    "format-muted": "  muted",
+    "tooltip": false,
+    "scroll-step": 1
+  },
+
+  "network": {
+    "format-wifi": "  {essid}",
+    "format-ethernet": "󰈀  {ifname}",
+    "format-disconnected": "󰖪  offline",
+    "tooltip": false
+  },
+
+  "battery": {
+    "format": "  {capacity}%",
+    "format-charging": "  {capacity}%",
+    "format-plugged": "  {capacity}%",
+    "tooltip": false,
+    "states": {
+      "warning": 25,
+      "critical": 12
+    }
+  },
+
+  "tray": {
+    "spacing": 8
+  }
+}

@@ -1,0 +1,104 @@
+/* ===== Waybar pill style (like screenshot) ===== */
+
+* {
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 12.5px;
+  min-height: 0;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+window#waybar {
+  background: transparent;   /* bar không có nền */
+  color: #eaf2ff;
+}
+
+/* --- Common pill look --- */
+@define-color pill-bg rgba(17, 17, 27, 0.60);
+@define-color pill-bg2 rgba(17, 17, 27, 0.70);
+@define-color text #eaf2ff;
+
+/* Tất cả module thành pill riêng */
+#custom-arch,
+#custom-clock,
+#temperature,
+#mpris,
+#pulseaudio,
+#network,
+#battery,
+#tray {
+  background: @pill-bg;
+  color: @text;
+  border-radius: 999px;
+  padding: 5px 12px;
+}
+
+/* Arch icon đẹp hơn (đậm & cân) */
+#custom-arch {
+  padding: 5px 12px;
+  background: @pill-bg2;
+}
+
+/* Clock giống ảnh (gọn) */
+#custom-clock {
+  background: @pill-bg2;
+}
+
+/* MPRIS: nếu title dài vẫn đẹp */
+#mpris {
+  padding-right: 14px;
+  padding-left: 14px;
+}
+
+/* Khung workspaces */
+#workspaces {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: @pill-bg;   /* đậm hơn */
+}
+
+/* Mỗi workspace */
+#workspaces button {
+  margin: 0 6px;
+  padding: 2px 10px;
+  border-radius: 999px;
+
+  /* icon rõ hơn */
+  opacity: 0.90;
+  color: rgba(255, 255, 255, 0.92);
+
+  /* không hiệu ứng */
+  background: transparent;
+  box-shadow: none;
+  transition: all 120ms ease;
+}
+
+/* Hover nhẹ thôi (không sáng) */
+#workspaces button:hover {
+  opacity: 1;
+}
+
+/* Active: nổi bật bằng nền + viền (không glow) */
+#workspaces button.active {
+  opacity: 1;
+  color: rgba(255, 255, 255, 1);
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  padding: 2px 14px;               /* nhấn active */
+}
+
+/* Urgent: chỉ đổi nền/viền nhẹ */
+#workspaces button.urgent {
+  opacity: 1;
+  background: rgba(255, 80, 80, 0.16);
+  border: 1px solid rgba(255, 80, 80, 0.28);
+}
+
+/* Tooltip */
+tooltip {
+  background: rgba(17, 17, 27, 0.92);
+  color: #eaf2ff;
+  border-radius: 12px;
+  padding: 8px 10px;
+}
