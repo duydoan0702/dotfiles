@@ -1,0 +1,7 @@
+{
+    "default_speed": 1.0,
+    "reset_speed_shortcut": "\\",
+    "slow_down_shortcut": "[",
+    "speed_factor": "10",
+    "speed_up_shortcut": "]"
+}
